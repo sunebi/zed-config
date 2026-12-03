@@ -1,0 +1,49 @@
+{
+  "theme": {
+    "dark": "Vitesse Refined Dark",
+    "light": "Vitesse Refined Light"
+  },
+  "icon_theme": "Symbols Icon Theme",
+  "base_keymap": "VSCode",
+  "buffer_font_family": "Input Mono",
+  "buffer_font_size": 14,
+  "ui_font_family": "Input Mono",
+  "window_title_format": "${projectName}",
+  "hide_mouse": "never",
+  "auto_signature_help": true,
+  "code_lens": "on",
+  "use_on_type_format": false,
+  "title_bar": {
+    "show_onboarding_banner": false
+  },
+  "seed_search_query_from_cursor": "selection",
+  "project_panel": {
+    "sticky_scroll": false
+  },
+  "tab_bar": {
+    "show_nav_history_buttons": false
+  },
+  "tabs": {
+    "git_status": true
+  },
+  "ensure_final_newline_on_save": false,
+  "line_ending": "prefer_lf",
+  "tab_size": 2,
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false
+  },
+  "disable_ai": true,
+  "git": {
+    "auto_fetch": {
+      "enabled": true
+    }
+  },
+  "journal": {
+    "hour_format": "hour24"
+  },
+  "suggest_extensions": false,
+  "jupyter": {
+    "enabled": false
+  }
+}
